@@ -1145,7 +1145,7 @@ class _Prefixed(io.RawIOBase):
             buffer[:n] = self._head[:n]
             self._head = self._head[n:]
             return n
-        return self._raw.readinto(buffer)  # ty: ignore[unresolved-attribute]
+        return self._raw.readinto(buffer)  # ty: ignore[missing-attribute]
 
     def close(self) -> None:
         try:
