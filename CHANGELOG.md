@@ -4,6 +4,12 @@ All notable changes to this project will be documented in this file.
 
 ## [Unreleased]
 
+### Changed
+
+- The development dependency `ty` now requires 0.0.107 or newer, up from 0.0.83. Older ty does
+  not know the `missing-attribute` rule the source suppresses, so it reported 2 diagnostics on a
+  clean tree. Development only; users installing the package see no difference.
+
 ## [1.4.1] (2026-11-16)
 
 ### Fixed
